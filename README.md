@@ -33,6 +33,7 @@ The notebook [`leverkusen23_24.ipynb`](leverkusen23_24.ipynb) is organised as fo
 [StatsBomb Open Data](https://github.com/statsbomb/open-data), accessed with [`statsbombpy`](https://github.com/statsbomb/statsbombpy). The open data includes only Leverkusen's 34 league matches from 2023/24, not the full Bundesliga.
 
 Data provided by StatsBomb.
+<img src="figures/HudlStatsbomb_Python.svg" alt="Hudl StatsBomb" width="200">
 
 ## How to run
 
